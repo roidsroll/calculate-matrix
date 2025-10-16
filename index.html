@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Matrix Calculator</h1>
+        <div class="calculator">
+            <div class="matrix-section">
+                <h2>2x2 Matrix</h2>
+                <div class="matrix-input" id="matrix2x2">
+                    <input type="number" placeholder="a">
+                    <input type="number" placeholder="b">
+                    <input type="number" placeholder="c">
+                    <input type="number" placeholder="d">
+                </div>
+                <button onclick="calculate2x2()">Calculate Determinant</button>
+                <div class="result" id="result2x2"></div>
+            </div>
+            <div class="matrix-section">
+                <h2>3x3 Matrix (Sarrus)</h2>
+                <div class="matrix-input" id="matrix3x3">
+                    <input type="number" placeholder="a">
+                    <input type="number" placeholder="b">
+                    <input type="number" placeholder="c">
+                    <input type="number" placeholder="d">
+                    <input type="number" placeholder="e">
+                    <input type="number" placeholder="f">
+                    <input type="number" placeholder="g">
+                    <input type="number" placeholder="h">
+                    <input type="number" placeholder="i">
+                </div>
+                <button onclick="calculate3x3()">Calculate Determinant</button>
+                <div class="result" id="result3x3"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
